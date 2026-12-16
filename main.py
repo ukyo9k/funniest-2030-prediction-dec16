@@ -11,7 +11,7 @@ import os
 
 ENTRY = (
     "In 2030, our fridge will order milk before we run out, "
-    "yet we will still stare into it hoping for a better dinner."
+    "yet we'll still stare into it hoping a better dinner has appeared."
 )
 
 MAX_CHARACTERS = 160
